@@ -1,0 +1,9 @@
+{
+  "name": "Your own answers",
+  "description": "Answers the house's questions. Ask your own way – a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+  "examples": [
+    "onde estão as chaves suplentes",
+    "qual é a palavra-passe do wifi",
+    "quando é recolhido o lixo"
+  ]
+}
