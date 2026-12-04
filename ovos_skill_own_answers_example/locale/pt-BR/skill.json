@@ -5,5 +5,6 @@
     "onde estão as chaves reserva",
     "qual é a senha do wifi",
     "quando o lixo é recolhido"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-answers-example/main/icon.png"
 }

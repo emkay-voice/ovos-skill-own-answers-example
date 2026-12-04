@@ -5,5 +5,6 @@
     "où sont les doubles des clés",
     "quel est le mot de passe du wifi",
     "quand passent les éboueurs"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-answers-example/main/icon.png"
 }
